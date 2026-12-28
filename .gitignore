@@ -1,0 +1,4 @@
+desk-clock.keystore
+build/
+*.apk
+*.idsig
