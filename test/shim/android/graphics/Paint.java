@@ -1,0 +1,4 @@
+package android.graphics;
+public class Paint { public static final int ANTI_ALIAS_FLAG=1; public enum Style{FILL,STROKE,FILL_AND_STROKE} public enum Join{MITER,ROUND,BEVEL} public enum Cap{BUTT,ROUND,SQUARE}
+int color=0xff000000;Style style=Style.FILL;Join j=Join.MITER;Cap c=Cap.BUTT;float w,ts=12;Shader sh; public Paint(int f){}
+public void setColor(int v){color=v;} public int getColor(){return color;} public void setStyle(Style s){style=s;} public Style getStyle(){return style;} public void setStrokeJoin(Join v){j=v;} public Join getStrokeJoin(){return j;} public void setStrokeCap(Cap v){c=v;} public Cap getStrokeCap(){return c;} public void setStrokeWidth(float v){w=v;} public float getStrokeWidth(){return w;} public void setTextSize(float v){ts=v;} public float getTextSize(){return ts;} public Shader setShader(Shader s){sh=s;return s;} public Shader getShader(){return sh;} }
